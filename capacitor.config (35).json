@@ -1,7 +1,0 @@
-{
-  "appId": "com.contoh.mawar",
-  "appName": "Malevolent Mawar",
-  "webDir": "www",
-  "backgroundColor": "#12151a",
-  "android": { "allowMixedContent": false }
-}
