@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Malevolent Mawar</string>
-    <string name="title_activity_main">Malevolent Mawar</string>
-    <string name="package_name">com.contoh.mawar</string>
-    <string name="custom_url_scheme">com.contoh.mawar</string>
-</resources>
